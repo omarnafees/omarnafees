@@ -1,29 +1,35 @@
 # Hi, I'm Omar 👋
 
-Electrical & Computer Engineering student at Al-Balqa Applied University, Jordan.
+**Computer Engineering Student | Embedded Systems & Hardware Enthusiast**
 
-I'm interested in **hardware and software development**, particularly embedded systems, electronics, and programming. I enjoy understanding how systems work from the hardware level to the software that powers them, through hands-on projects and continuous learning.
+I'm a Computer Engineering student at **Al-Balqa Applied University (BAU), Jordan**, interested in the intersection of hardware and software.
 
-### Current Focus
+I enjoy learning how electronic circuits, digital systems, and embedded software work together through hands-on experiments, practical projects, and continuous learning.
+
+### 🎯 Current Focus
 - Embedded systems and microcontrollers
-- Software development and programming
-- Digital logic and electronics
-- PCB design and hardware development
+- C/C++ programming and problem-solving
+- Digital logic and computer hardware
+- Electronics and circuit fundamentals
+- Exploring PCB design and hardware development
 
-### Technical Skills
-- **Hardware:** Arduino Uno, basic electronics
-- **Programming:** C/C++, Java
-- **Tools:** Git, GitHub
+### 🛠️ Technical Skills
 
-### Projects
-I build and document practical projects to strengthen my engineering skills, explore new technologies, and develop solutions that combine hardware and software.
+- **Programming:** C, C++, Java
+- **Hardware:** Arduino Uno, basic electronics, microcontroller interfacing
+- **Tools:** Git, GitHub, Visual Studio Code
 
-Explore my repositories to see what I'm building.
+### 🔧 Projects & Learning
 
-### Connect
-- **Email:** o.nafees7@gmail.com
-- **LinkedIn:** www.linkedin.com/in/omarnafees
+I build and document practical projects to strengthen my engineering fundamentals, experiment with new technologies, and develop a deeper understanding of how hardware and software interact.
+
+My repositories showcase my learning journey, experiments, and projects as I continue developing my skills in computer engineering.
+
+### 📫 Connect With Me
+
+- **Email:** [o.nafees7@gmail.com](mailto:o.nafees7@gmail.com)
+- **LinkedIn:** [linkedin.com/in/omarnafees](https://www.linkedin.com/in/omarnafees)
 
 ---
 
-*Learning by building. Improving one project at a time.*
+*Learning by building. Growing through engineering.*
