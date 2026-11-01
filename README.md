@@ -1,15 +1,15 @@
 # Hi, I'm Omar 👋
 
-**Computer Engineering Student | Embedded Systems & Hardware Enthusiast**
+**Computer Engineering Student | Embedded Systems & Hardware Engineering**
 
-I'm a Computer Engineering student at **Al-Balqa Applied University (BAU), Jordan**, interested in the intersection of hardware and software.
+I'm a Computer Engineering student at **Al-Balqa Applied University (BAU), Jordan**, interested in hardware engineering, embedded systems, and the integration of hardware and software.
 
-I enjoy learning how electronic circuits, digital systems, and embedded software work together through hands-on experiments, practical projects, and continuous learning.
+I enjoy designing and understanding electronic circuits, working with digital hardware, and developing embedded software that brings hardware to life.
 
 ### 🎯 Current Focus
 - Embedded systems and microcontrollers
 - C/C++ programming and problem-solving
-- Digital logic and computer hardware
+- Digital logic and computer architecture
 - Electronics and circuit fundamentals
 - Exploring PCB design and hardware development
 
@@ -19,11 +19,11 @@ I enjoy learning how electronic circuits, digital systems, and embedded software
 - **Hardware:** Arduino Uno, basic electronics, microcontroller interfacing
 - **Tools:** Git, GitHub, Visual Studio Code
 
-### 🔧 Projects & Learning
+### 🔧 Projects
 
-I build and document practical projects to strengthen my engineering fundamentals, experiment with new technologies, and develop a deeper understanding of how hardware and software interact.
+I build and document practical engineering projects to strengthen my fundamentals, explore new technologies, and understand how hardware and software interact.
 
-My repositories showcase my learning journey, experiments, and projects as I continue developing my skills in computer engineering.
+Check out my repositories to see my projects, experiments, and progress in computer engineering.
 
 ### 📫 Connect With Me
 
