@@ -20,6 +20,12 @@ Focused on hardware engineering and embedded systems, with an interest in develo
 - **Programming Languages:** C, C++
 - **Development Tools:** Git, GitHub, Visual Studio Code
 
+### Currently Learning
+- Python Programming
+- PCB Design with KiCad
+- Electronic Circuit Design
+- Circuit Simulation with LTspice
+
 ### Connect
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/omarnafees/)
 - **Email:** [o.nafees7@gmail.com](mailto:o.nafees7@gmail.com)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/omarnafees/)
