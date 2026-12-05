@@ -1,35 +1,25 @@
-# Hi, I'm Omar 👋
+# Omar Nafees
 
-**Computer Engineering Student | Embedded Systems & Hardware Engineering**
+**Electrical & Computer Engineering Student**  
+Al-Balqa Applied University (BAU)  
+Faculty of Engineering Technology
 
-I'm a Computer Engineering student at **Al-Balqa Applied University (BAU), Jordan**, interested in hardware engineering, embedded systems, and the integration of hardware and software.
+Focused on hardware engineering and embedded systems, with an interest in developing practical electronic and computing systems.
 
-I enjoy designing and understanding electronic circuits, working with digital hardware, and developing embedded software that brings hardware to life.
+### Technical Interests
+- Analog & Digital Electronics
+- Electronic Circuit Design
+- PCB Design & Development
+- Digital Logic & FPGA
+- Computer Architecture
+- Embedded Systems & Microcontrollers
+- Semiconductor & IC Design
 
-### 🎯 Current Focus
-- Embedded systems and microcontrollers
-- C/C++ programming and problem-solving
-- Digital logic and computer architecture
-- Electronics and circuit fundamentals
-- Exploring PCB design and hardware development
+### Tools & Technologies
+- **PCB Design:** KiCad
+- **Programming Languages:** C, C++
+- **Development Tools:** Git, GitHub, Visual Studio Code
 
-### 🛠️ Technical Skills
-
-- **Programming:** C, C++, Java
-- **Hardware:** Arduino Uno, basic electronics, microcontroller interfacing
-- **Tools:** Git, GitHub, Visual Studio Code
-
-### 🔧 Projects
-
-I build and document practical engineering projects to strengthen my fundamentals, explore new technologies, and understand how hardware and software interact.
-
-Check out my repositories to see my projects, experiments, and progress in computer engineering.
-
-### 📫 Connect With Me
-
+### Connect
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/omarnafees/)
 - **Email:** [o.nafees7@gmail.com](mailto:o.nafees7@gmail.com)
-- **LinkedIn:** [linkedin.com/in/omarnafees](https://www.linkedin.com/in/omarnafees)
-
----
-
-*Learning by building. Growing through engineering.*
